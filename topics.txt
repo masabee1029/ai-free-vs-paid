@@ -58,4 +58,12 @@
 済 Copilotの個人向けと会社向けの違い｜同じアイコンで中身はどう違う？ | Copilot | copilot-personal-vs-work
 済 NotebookLMの音声解説は無料で何回作れる？有料との違い | NotebookLM | notebooklm-audio-overview-free
 済 Canva AIの画像生成の無料回数｜どこまで無料で作れる？ | Canva | canva-ai-image-generation-free
+ChatGPTの有料プランの支払い方法と無料期間｜始める前の確認 | ChatGPT | chatgpt-paid-payment-trial
+ChatGPTのクレジット追加の料金｜上限を超えたときの考え方 | ChatGPT | chatgpt-credits-price
+Geminiの学生無料｜対象と期間と申し込みの確認 | Gemini | gemini-student-free
+Gemini Enterpriseの料金｜会社で使うときの確認 | Gemini | gemini-enterprise-price
+Copilot Proの料金｜個人で入れる価値はある？ | Copilot | copilot-pro-price
+Copilot Chat（無料）の制限｜会社のアカウントで使える範囲 | Copilot | copilot-chat-basic-limit
+NotebookLMとClaudeの比較｜資料を読ませるならどっち？ | 比較 | notebooklm-vs-claude
+Geminiの有料プランPlusとProの違い｜どちらを選ぶ？ | Gemini | gemini-plus-vs-pro
 ChatGPTとClaudeの比較｜文章を書くならどっち？ | 比較 | chatgpt-vs-claude
