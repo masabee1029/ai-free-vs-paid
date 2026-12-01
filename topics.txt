@@ -62,8 +62,8 @@ ChatGPTの有料プランの支払い方法と無料期間｜始める前の確�
 ChatGPTのクレジット追加の料金｜上限を超えたときの考え方 | ChatGPT | chatgpt-credits-price
 Geminiの学生無料｜対象と期間と申し込みの確認 | Gemini | gemini-student-free
 Gemini Enterpriseの料金｜会社で使うときの確認 | Gemini | gemini-enterprise-price
-Copilot Proの料金｜個人で入れる価値はある？ | Copilot | copilot-pro-price
-Copilot Chat（無料）の制限｜会社のアカウントで使える範囲 | Copilot | copilot-chat-basic-limit
+Canva AIの年齢制限｜何歳から使える？無料版との関係 | Canva | canva-ai-age-limit
+AI資料作成の無料と有料の比較｜Canva・Copilot・Gemini・ChatGPTで何が違う？ | 比較 | ai-documents-free-vs-paid
 NotebookLMとClaudeの比較｜資料を読ませるならどっち？ | 比較 | notebooklm-vs-claude
 Geminiの有料プランPlusとProの違い｜どちらを選ぶ？ | Gemini | gemini-plus-vs-pro
 ChatGPTとClaudeの比較｜文章を書くならどっち？ | 比較 | chatgpt-vs-claude
