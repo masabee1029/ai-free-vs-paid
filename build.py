@@ -581,7 +581,8 @@ def build():
         # 導入文のあと（最初の見出しの前）に目次と短い誘導、まとめの前に全部入りの誘導
         k = art.find("<h2")
         if k > 0:
-            art = art[:k] + toc + picks_box(cat, SITECFG["picks_title_short"], compact=True, slug=a["slug"]) + art[k:]
+            # 2026-12-02 site-improve-daily: 冒頭の短い商品枠は、まとめ前の枠と同じ商品の重複だったので外した（広告リンク 1 記事 15〜34 個→減らす。押される場所をまとめ前の 1 か所に絞る）
+            art = art[:k] + toc + (picks_box(cat, SITECFG["picks_title_short"], compact=True, slug=a["slug"]) if SITECFG.get("top_picks", False) else "") + art[k:]
         else:
             art = toc + art
         k = art.rfind('<h2 id="s%d">' % len(a["toc"])) if a["toc"] else -1
