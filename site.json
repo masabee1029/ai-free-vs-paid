@@ -561,5 +561,140 @@
     "会議の録音を聞き返せる"
    ]
   ]
+ },
+ "rk_item_aff": "5867408e.a723d753.5867408f.9cd38db5",
+ "rk_items": {
+  "Claude Code実践入門": {
+   "url": "https://item.rakuten.co.jp/book/18646353/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3119/9784815643119_1_10.jpg",
+   "me": 1213310,
+   "item": "21970563"
+  },
+  "Claude Code徹底活用術": {
+   "url": "https://item.rakuten.co.jp/book/18631760/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2901/9784534062901_1_2.jpg",
+   "me": 1213310,
+   "item": "21957111"
+  },
+  "CopilotとはじめるExcel関数": {
+   "url": "https://item.rakuten.co.jp/book/18773404/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5683/9784899775683_1_4.jpg",
+   "me": 1213310,
+   "item": "22070187"
+  },
+  "Excel関数 やさしい教科書（一冊に凝縮）": {
+   "url": "https://item.rakuten.co.jp/book/18249732/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6463/9784815636463_1_10.jpg",
+   "me": 1213310,
+   "item": "21622072"
+  },
+  "Gemini AI活用 最強の教科書": {
+   "url": "https://item.rakuten.co.jp/book/18577026/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5834/9784297155834_1_36.jpg",
+   "me": 1213310,
+   "item": "21910950"
+  },
+  "Gemini 最強のAI仕事術": {
+   "url": "https://item.rakuten.co.jp/book/18302632/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7432/9784875867432_1_5.jpg",
+   "me": 1213310,
+   "item": "21670282"
+  },
+  "Google NotebookLM 即効活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18551178/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5995/9784297155995_1_26.jpg",
+   "me": 1213310,
+   "item": "21888883"
+  },
+  "Google NotebookLM 徹底活用術": {
+   "url": "https://item.rakuten.co.jp/book/18420245/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2413/9784534062413_1_2.jpg",
+   "me": 1213310,
+   "item": "21778886"
+  },
+  "Googleサービスがぜんぶわかる本 最新Gemini対応版": {
+   "url": "https://item.rakuten.co.jp/book/18685572/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0561/9784299080561_1_5.jpg",
+   "me": 1213310,
+   "item": "22005144"
+  },
+  "Microsoft 365 Copilot 活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18570834/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0519/9784296080519_1_6.jpg",
+   "me": 1213310,
+   "item": "21904859"
+  },
+  "Microsoft 365 Copilot活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18570834/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0519/9784296080519_1_6.jpg",
+   "me": 1213310,
+   "item": "21904859"
+  },
+  "この一冊で全部わかる ChatGPT & Copilotの教科書": {
+   "url": "https://item.rakuten.co.jp/book/18530163/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1375/9784815641375_1_9.jpg",
+   "me": 1213310,
+   "item": "21870883"
+  },
+  "できるChatGPT": {
+   "url": "https://item.rakuten.co.jp/book/18544423/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4262/9784295024262_1_5.jpg",
+   "me": 1213310,
+   "item": "21882529"
+  },
+  "できるClaude＆Claude Cowork": {
+   "url": "https://item.rakuten.co.jp/book/18647512/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4842/9784295024842_1_3.jpg",
+   "me": 1213310,
+   "item": "21971804"
+  },
+  "できるポケット 時短の王道 Excel関数全事典": {
+   "url": "https://item.rakuten.co.jp/book/18102302/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1186/9784295021186_1_2.jpg",
+   "me": 1213310,
+   "item": "21490391"
+  },
+  "よくわかる Microsoft 365使いこなし術": {
+   "url": "https://item.rakuten.co.jp/book/17348645/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0230/9784867750230_1_3.jpg",
+   "me": 1213310,
+   "item": "20824991"
+  },
+  "ビジュアル グーグルの最強AI Gemini活用術": {
+   "url": "https://item.rakuten.co.jp/book/18611267/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0817/9784296210817_1_3.jpg",
+   "me": 1213310,
+   "item": "21940368"
+  },
+  "プレゼン資料の図解化大全": {
+   "url": "https://item.rakuten.co.jp/book/18100331/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8337/9784478118337_1_2.jpg",
+   "me": 1213310,
+   "item": "21486686"
+  },
+  "今すぐ使えるかんたん Microsoft 365": {
+   "url": "https://item.rakuten.co.jp/book/18463479/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4059/9784297154059_1_24.jpg",
+   "me": 1213310,
+   "item": "21812668"
+  },
+  "外資系コンサルのリサーチ技法": {
+   "url": "https://item.rakuten.co.jp/book/17405993/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8164/9784492558164.jpg",
+   "me": 1213310,
+   "item": "20872853"
+  },
+  "実践Claude Code入門": {
+   "url": "https://item.rakuten.co.jp/book/18439208/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3540/9784297153540_1_34.jpg",
+   "me": 1213310,
+   "item": "21793433"
+  },
+  "生成AIの安全性入門": {
+   "url": "https://item.rakuten.co.jp/book/18624891/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7029/9784297157029_1_48.jpg",
+   "me": 1213310,
+   "item": "21951187"
+  }
  }
 }
