@@ -47,6 +47,8 @@ category: 比較
 | 月払いの場合 | ― | Microsoft 365 Copilot Business：月3,778円 | 公式の料金ページで確認 |
 | 増えること | ― | Word・Excel・PowerPoint・Outlook・Teamsの中のCopilot、業務データをもとにするAIチャット、調査や分析のエージェント（決まった作業を任せられるAIの機能） | Standard以上で、ドキュメント・スプレッドシート・スライド・Meet・ドライブの中のGemini、より高性能なモデル |
 
+[[chart:col|1人あたりの月の金額（年払い・税抜き）|Starter=800, Standard=1600, Plus=2500, Copilot割引=2698, Copilot通常=3148|円|上の表の数字。Starter・Standard・PlusはGoogle Workspaceのプランそのものの料金。CopilotはMicrosoft 365 Copilot Businessで、今のMicrosoft 365の料金に足す金額。割引は2026年12月31日まで]]
+
 Microsoftの料金ページには、Copilotを含んだセットのプランもあります。Microsoft 365 Business Standard（Copilotを含む）は年払いで月3,523円相当、Business Premium（Copilotを含む）は月4,797円相当です（税抜き）。大企業向けの料金は、公式の料金ページで最新の金額を確かめてください。
 
 Google Workspaceの料金は、新規の契約向けの割引が表示されることがあります。上の金額は割引前の年払いの表示です。

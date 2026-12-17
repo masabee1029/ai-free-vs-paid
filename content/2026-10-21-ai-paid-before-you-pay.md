@@ -14,18 +14,26 @@ AIの有料プランに申し込む前に、「本当に払う価値があるか
 
 ## 6つのAIの課金を比較：個人向けの料金
 
-まずは、個人で申し込める主な有料プランの料金です。
+まずは、個人で申し込める主な有料プランの料金です。料金の安い順に、左から並べています（Canva以外は月払いの金額、Canvaは年払いの金額です）。
 
-| AI | 主な有料プラン | 料金 | 支払いの通貨 |
-|---|---|---|---|
-| ChatGPT | Go／Plus／Pro | 月1,400円／月3,000円／月16,800円から（Proは100・200・500ドルの3段階） | 日本円（日本の料金ページの表示） |
-| Gemini | Google AI Plus／Pro／Ultra | 月725円／月2,900円／月14,500円から | 日本円 |
-| Claude | Pro／Max／Ultra | Proは月20ドル（年払いなら月17ドル相当）、Maxは月100ドル、Ultraは月200ドル | 米ドル（税抜き表示） |
-| Copilot | Microsoft 365 Personal／Family／Premium | 月2,130円／月2,740円／月3,200円（年払いならそれぞれ年21,300円／27,400円／32,000円） | 日本円 |
-| NotebookLM | GoogleのAIプランに含まれる | Google AI Plus・Pro・Ultraの料金に含まれる | 日本円 |
-| Canva AI | Canvaプロ／ビジネス | 年11,800円／年18,800円（1人あたり） | 日本円 |
+| AI | 1つめのプラン | 2つめのプラン | 3つめのプラン | 支払いの通貨 |
+|---|---|---|---|---|
+| ChatGPT | Go：月1,400円 | Plus：月3,000円 | Pro：月16,800円から | 日本円（日本の料金ページの表示） |
+| Gemini | Google AI Plus：月725円 | Google AI Pro：月2,900円 | Google AI Ultra：月14,500円から | 日本円 |
+| Claude | Pro：月20ドル | Max：月100ドル | Ultra：月200ドル | 米ドル（税抜き表示） |
+| Copilot | Microsoft 365 Personal：月2,130円 | Microsoft 365 Family：月2,740円 | Microsoft 365 Premium：月3,200円 | 日本円 |
+| NotebookLM | Google AI Plusの料金に含まれる | Google AI Proの料金に含まれる | Google AI Ultraの料金に含まれる | 日本円 |
+| Canva AI | Canvaプロ：年11,800円（1人あたり） | Canvaビジネス：年18,800円（1人あたり） | ― | 日本円 |
+
+表に入れなかった金額は、次のとおりです。
+
+- ChatGPT Pro：100・200・500ドルの3段階
+- Claude Pro：年払いなら月17ドル相当
+- Microsoft 365：年払いなら、Personalは年21,300円、Familyは年27,400円、Premiumは年32,000円
 
 米ドルで払うサービスは、日本円の金額が為替で変わります。申し込みの前に、請求画面に出る金額を確かめておくと安心です。
+
+[[chart:col|日本円で払う、月3,000円までのプランの料金|AI Plus=725, Canvaプロ=983, ChatGPT Go=1400, MS 365=2130, AI Pro=2900, ChatGPT Plus=3000|円|上の表の金額（2026年12月1日確認）。Canvaプロは年11,800円を12か月で割った約983円。AI Plus・AI ProはGoogleのプラン、MS 365はMicrosoft 365 Personalの月払い。月14,500円からのプランと、米ドルのClaudeは入れていません]]
 
 ## 確認1：無料版で「何が」足りないのか
 
@@ -73,7 +81,7 @@ Microsoft 365 PersonalとPremiumには、1か月の無料体験が用意され�
 | ChatGPT | 会話内容を改善に使う場合があり、学習への利用はオプトアウト（利用しない設定）できる | ChatGPT Businessは、ワークスペースのデータを学習に使わないと案内。1人あたり月3,850円（年払いなら月3,050円）、2席から |
 | Gemini | 人間のレビュアーがチャットの一部を確認することがある。アクティビティの保存をオフにすると、今後のチャットは学習に使われない | Google Workspaceは、事前の許可なしにお客様データをモデルのトレーニングに使わないと案内 |
 | Claude | モデルのトレーニングはオプトアウトできる | Team・Enterpriseは、モデルのトレーニングは「デフォルトでなし」。Teamは1人あたり月25ドル（年払いなら月20ドル） |
-| Copilot | 個人のMicrosoftアカウントで使う | 会社のアカウントのCopilot Chatは、プロンプトと応答が基礎モデルの学習に使われないと公式の技術資料に記載 |
+| Copilot | 個人のMicrosoftアカウントで使う | 会社のアカウントのCopilot Chatは、プロンプト（AIへの指示文）と応答が基礎モデルの学習に使われないと公式の技術資料に記載 |
 
 会社にすでにCopilot ChatやGoogle Workspaceが入っているなら、自分で課金する前に、そちらで足りるかを試してみるのもよい方法です。会社で使うAIの選び方は、[CopilotとGeminiの比較](copilot-vs-gemini.html)で紹介しています。
 

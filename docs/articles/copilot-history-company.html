@@ -39,6 +39,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -102,6 +103,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: biz-tech (2026-10-27) */
@@ -236,7 +246,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/chatgpt.html">ChatGPT</a><a href="../category/gemini.html">Gemini</a><a href="../category/claude.html">Claude</a><a href="../category/copilot.html" class="on">Copilot</a><a href="../category/notebooklm.html">NotebookLM</a><a href="../category/canva.html">Canva</a><a href="../category/compare.html">比較</a></nav><a href="../index.html"><img class="site-banner" src="../img/header.jpg" alt="AIで作成したイメージ画像：AIの無料と有料くらべ"></a></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/copilot.html">Copilot</a> ＞ Copilotの履歴は会社にバレる？仕事で使う前に知っておきたいこと</div><article><a class="tag" href="../category/copilot.html">Copilot</a><span class="date">2026-10-21</span><h1>Copilotの履歴は会社にバレる？仕事で使う前に知っておきたいこと</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/copilot-history-company.jpg" alt="AIで作成したイメージ画像：Copilotの履歴は会社にバレる？仕事で使う前に知っておきたいこと"><div class="lead"><strong>この記事でわかること</strong>Copilotの履歴は会社にバレるのか、仕事で使う前に知っておきたい仕組みを公式資料から整理します。会社のアカウントで使うと記録はどこに残るか、管理者は何ができるか、削除したらどうなるか、個人のアカウントとの違いを表でまとめました。</div><p>仕事でCopilot（コパイロット）を使う前に、入力した内容がどう残るのか知っておきたいですよね？<br>結論から言うと、会社のアカウントで使うCopilotの履歴は、会社の仕組みの中に記録され、会社のコンプライアンス（法令や社内ルールを守るための仕組み）の担当者が、決められた手順で検索できるようになっています。公式の資料には、プロンプト（あなたが入力した内容）と応答が会社の保持の決まりに従って記録され、電子情報開示（法務・調査のための検索）で使えると書かれています。<br>つまり「隠れて使う道具」ではなく「社内のメールと同じように扱われる道具」と考えると、安心して使いどころを決められます。</p>
 <p><strong>確認日：2026年12月1日</strong>（料金・上限は各社の公式情報で確認。変わることがあります）</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">会社のアカウントで使うと、履歴はどこに残る？</a></li><li><a href="#s2">会社のアカウントと個人のアカウントの違い</a></li><li><a href="#s3">自分で履歴を消したら、会社からも消える？</a></li><li><a href="#s4">仕事で安心して使うための4つのこと</a></li><li><a href="#s5">確かめた公式の情報</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">会社のアカウントで使うと、履歴はどこに残る？</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">会社のアカウントで使うと、履歴はどこに残る？</a></li><li><a href="#s2">会社のアカウントと個人のアカウントの違い</a></li><li><a href="#s3">自分で履歴を消したら、会社からも消える？</a></li><li><a href="#s4">仕事で安心して使うための4つのこと</a></li><li><a href="#s5">確かめた公式の情報</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに出す、指示や質問の文</dd><dt>利用規程</dt><dd>会社が決めた、道具や情報の使い方の決まり</dd><dt>エンタープライズ データ保護</dt><dd>会社のアカウントのデータを、会社の契約で守る仕組み</dd></dl></div><h2 id="s1">会社のアカウントで使うと、履歴はどこに残る？</h2>
 <p>Microsoftの技術資料（Microsoft Learn）によると、会社のアカウントで使うCopilotのやり取りは、次のように扱われます。</p>
 <ul><li>Copilotのやり取りのデータは、使った人のメールボックス（Outlookのメールが入っている場所）の中の、見えないフォルダーに保存される</li><li>この見えないフォルダーは、あなたや管理者が直接開いて読むためのものではなく、コンプライアンスの担当者が電子情報開示の道具で検索するためのもの</li><li>会社は保持ポリシー（何日残すか、いつ消すかの決まり）を設定でき、決まりに従って残したり消したりできる</li><li>やり取りは監査（いつ誰が何をしたかの記録）にも対応している</li></ul>
 <p>たとえるなら、会社のメールと同じです。会社のメールも、普段は上司が勝手に読むものではありませんが、会社の決まった手順があれば、法務や調査のために検索できる仕組みになっています。Copilotのやり取りも、その仲間に入ったと考えると分かりやすいです。</p>

@@ -39,6 +39,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -102,6 +103,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: biz-tech (2026-10-27) */
@@ -236,7 +246,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/chatgpt.html">ChatGPT</a><a href="../category/gemini.html">Gemini</a><a href="../category/claude.html">Claude</a><a href="../category/copilot.html">Copilot</a><a href="../category/notebooklm.html" class="on">NotebookLM</a><a href="../category/canva.html">Canva</a><a href="../category/compare.html">比較</a></nav><a href="../index.html"><img class="site-banner" src="../img/header.jpg" alt="AIで作成したイメージ画像：AIの無料と有料くらべ"></a></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/notebooklm.html">NotebookLM</a> ＞ NotebookLM無料版の制限と上限｜ノートブック数・ソース数</div><article><a class="tag" href="../category/notebooklm.html">NotebookLM</a><span class="date">2026-10-21</span><h1>NotebookLM無料版の制限と上限｜ノートブック数・ソース数</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/notebooklm-free-limits.jpg" alt="AIで作成したイメージ画像：NotebookLM無料版の制限と上限｜ノートブック数・ソース数"><div class="lead"><strong>この記事でわかること</strong>NotebookLM（Gemini Notebook）無料版の制限と上限を、公式ヘルプの数字で確かめました。ノートブック数は100個、ソース数は1つに50個、質問は1日50回。資料1つの大きさ、リセットの時期、上限に届いたときの工夫まで会社員向けにまとめます。</div><p>NotebookLMを無料で使い始めて、「どこまで入れられるのかな」と気になっていませんか。<br>結論からいうと、無料版の上限は<strong>ノートブック100個、1つのノートブックにソース（資料）50個、質問は1日50回</strong>です。資料1つの大きさは最大50万語・200MBまでです。<br>仕事の資料をまとめる用途なら、無料版でも始めるには十分な量です。この記事では、数字の中身と、上限に届いたときの工夫を紹介します。</p>
 <p><strong>確認日：2026年12月1日</strong>（料金・上限は各社の公式情報で確認。変わることがあります）</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まず押さえたい3つの上限</a></li><li><a href="#s2">無料版の上限の一覧（有料との比較）</a></li><li><a href="#s3">上限がリセットされるタイミング</a></li><li><a href="#s4">資料1つの大きさと、入れられる資料の種類</a></li><li><a href="#s5">上限に届いたときの工夫</a></li><li><a href="#s6">確かめた公式の情報</a></li><li><a href="#s7">まとめ</a></li></ol></div><h2 id="s1">まず押さえたい3つの上限</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まず押さえたい3つの上限</a></li><li><a href="#s2">無料版の上限の一覧（有料との比較）</a></li><li><a href="#s3">上限がリセットされるタイミング</a></li><li><a href="#s4">資料1つの大きさと、入れられる資料の種類</a></li><li><a href="#s5">上限に届いたときの工夫</a></li><li><a href="#s6">確かめた公式の情報</a></li><li><a href="#s7">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>Deep Research</dt><dd>テーマを渡すと、AIが調べてレポートにまとめる機能</dd><dt>利用規程</dt><dd>会社が決めた、道具や情報の使い方の決まり</dd></dl></div><h2 id="s1">まず押さえたい3つの上限</h2>
 <p>NotebookLMは、2026年7月から公式の名前が「Gemini Notebook」に変わりました。公式ヘルプでは、無料版は「Standard（スタンダード）」と呼ばれています。</p>
 <p>無料版で最初に気にしたいのは、次の3つです。</p>
 <ol><li><strong>ノートブックの数：1人100個まで</strong>。ノートブックは、資料をまとめて入れておく「ファイルの箱」のようなものです</li><li><strong>ソースの数：1つのノートブックに50個まで</strong>。ソースは、AIに読ませる元の資料（PDF、Googleドキュメント、Webページ、YouTubeの動画など）のことです</li><li><strong>質問の回数：1日50回まで</strong>。資料について質問するチャットの回数です</li></ol>

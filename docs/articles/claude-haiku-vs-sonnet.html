@@ -39,6 +39,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -102,6 +103,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: biz-tech (2026-10-27) */
@@ -236,13 +246,13 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/chatgpt.html">ChatGPT</a><a href="../category/gemini.html">Gemini</a><a href="../category/claude.html" class="on">Claude</a><a href="../category/copilot.html">Copilot</a><a href="../category/notebooklm.html">NotebookLM</a><a href="../category/canva.html">Canva</a><a href="../category/compare.html">比較</a></nav><a href="../index.html"><img class="site-banner" src="../img/header.jpg" alt="AIで作成したイメージ画像：AIの無料と有料くらべ"></a></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/claude.html">Claude</a> ＞ Claude HaikuとSonnetの違い｜料金と仕事での使い分け</div><article><a class="tag" href="../category/claude.html">Claude</a><span class="date">2026-11-13</span><h1>Claude HaikuとSonnetの違い｜料金と仕事での使い分け</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/claude-haiku-vs-sonnet.jpg" alt="AIで作成したイメージ画像：Claude HaikuとSonnetの違い｜料金と仕事での使い分け"><div class="lead"><strong>この記事でわかること</strong>Claude HaikuとSonnetの違いを、公式の料金ページとモデル一覧（2026年11月13日確認）でくらべます。Haiku 5.5は速さと低い料金、Sonnet 5.5は速さと賢さのバランス型。無料版ではどちらも使え、Opusは有料版のみという整理と、仕事での使い分けの目安をまとめました。</div><p>Claudeの画面で、モデルの名前が「Haiku」「Sonnet」「Opus」と並んでいて、どれを選べばいいのか迷ったことはありませんか。<br>Claude HaikuとSonnetの違いを一言でいうと、<strong>Haikuは「いちばん速く、料金が低い」モデル、Sonnetは「速さと賢さのバランスがよい」モデル</strong>です。ふだんの仕事の文章づくりなら、まずSonnetを選び、短い作業を大量にこなしたいときにHaikuを検討する、という使い分けが目安になります。</p>
 <p><strong>確認日：2026年12月1日</strong>（料金・上限は各社の公式情報で確認。変わることがあります）</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">HaikuとSonnetを表でくらべる</a></li><li><a href="#s2">無料版と有料版では、どちらが使える？</a></li><li><a href="#s3">仕事での使い分けの目安</a></li><li><a href="#s4">向かない人・注意点</a></li><li><a href="#s5">確かめた公式の情報</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">HaikuとSonnetを表でくらべる</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">HaikuとSonnetを表でくらべる</a></li><li><a href="#s2">無料版と有料版では、どちらが使える？</a></li><li><a href="#s3">仕事での使い分けの目安</a></li><li><a href="#s4">向かない人・注意点</a></li><li><a href="#s5">確かめた公式の情報</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>トークン</dt><dd>AIが文章の量を数えるときの単位</dd><dt>コンテキストウィンドウ</dt><dd>AIが一度に読んで覚えておける文章の量</dd><dt>API料金</dt><dd>プログラムからAIを使うときの、使った分だけ払う料金</dd></dl></div><h2 id="s1">HaikuとSonnetを表でくらべる</h2>
 <p>公式のモデル一覧（開発者向けの資料）に書かれている内容を、表にまとめました。</p>
 <div class="tbl"><table><tr><th>項目</th><th>Claude Haiku 5.5</th><th>Claude Sonnet 5.5</th></tr><tr><td>公式の説明</td><td>速さが大事な、大量の作業向け（分類・情報の抜き出し・振り分けなど）</td><td>速さと賢さのいちばんよい組み合わせ</td></tr><tr><td>速さ（現行モデル内の比較）</td><td>いちばん速い</td><td>速い</td></tr><tr><td>API料金（入力・100万トークンあたり）</td><td>0.10ドルから</td><td>2ドル</td></tr><tr><td>API料金（出力・100万トークンあたり）</td><td>0.50ドルから</td><td>10ドル</td></tr><tr><td>一度に扱える長さ（コンテキストウィンドウ）</td><td>100万トークン</td><td>100万トークン</td></tr></table></div>
 <p>トークンは、AIが文章を読み書きするときの文字の単位です。API料金は、プログラムからClaudeを使う場合の料金で、ふだんclaude.aiの画面で使う分は、次の月額プランが基本になります。金額はすべて米ドルで、税は含まれていません。</p>
 <h2 id="s2">無料版と有料版では、どちらが使える？</h2>
 <p>公式の料金ページには、プランごとの使えるモデルが次のように書かれています。</p>
-<div class="tbl"><table><tr><th>プラン</th><th>月額</th><th>使えるモデル</th></tr><tr><td>Free（無料）</td><td>0ドル</td><td>Sonnet・Haiku（Opusはなし）</td></tr><tr><td>Pro</td><td>月払いで月20ドル、年払いで月17ドル相当</td><td>Opus・Sonnet・Haiku</td></tr><tr><td>Max</td><td>月100ドル</td><td>Opus・Sonnet・Haiku</td></tr><tr><td>Team（標準席）</td><td>年払いで1席月20ドル、月払いで月25ドル</td><td>Opus・Sonnet・Haiku</td></tr></table></div>
+<div class="tbl"><table><tr><th>プラン</th><th>月払いの月額</th><th>年払いの月額</th><th>使えるモデル</th></tr><tr><td>Free（無料）</td><td>0ドル</td><td>―</td><td>Sonnet・Haiku（Opusはなし）</td></tr><tr><td>Pro</td><td>月20ドル</td><td>月17ドル相当</td><td>Opus・Sonnet・Haiku</td></tr><tr><td>Max</td><td>月100ドル</td><td>―</td><td>Opus・Sonnet・Haiku</td></tr><tr><td>Team（標準席）</td><td>1席月25ドル</td><td>1席月20ドル</td><td>Opus・Sonnet・Haiku</td></tr></table></div>
 <p>つまり、<strong>HaikuとSonnetの違いを試すだけなら、無料版でできます</strong>。有料版で増えるのは、上位モデルのOpusと、使える量です。料金ページには、使える量の上限は「どのモデルを使うか」や、会話の長さ、ファイルの大きさでも変わる、と書かれています。同じ無料版でも、長い会話や大きなファイルを渡すと、早く上限に近づきます。プランの違いは<a href="claude-free-vs-paid.html">Claudeの無料と有料の違い</a>に、無料版の上限は<a href="claude-free-limits.html">Claude無料版の上限</a>にまとめています。</p>
 <h2 id="s3">仕事での使い分けの目安</h2>
 <p>公式の説明をもとに、会社員の仕事の場面に当てはめると、次のように考えられます（あくまで目安で、作業の内容によって向き不向きは変わります）。</p>

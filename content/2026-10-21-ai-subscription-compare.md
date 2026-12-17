@@ -18,14 +18,18 @@ AIのサブスク（月額で払う有料プラン）、気になってはいて
 |---|---|---|---|
 | ChatGPT | ChatGPT Go：月1,400円 | ChatGPT Plus：月3,000円 | 日本円（日本の料金ページの表示） |
 | Gemini | Google AI Plus：月725円 | Google AI Pro：月2,900円 | 日本円 |
-| Claude | ― | Claude Pro：月20ドル（年払いなら月17ドル相当・年200ドル） | 米ドル（税抜き表示） |
-| Copilot | ― | Microsoft 365 Personal：月2,130円（年払いなら年21,300円） | 日本円 |
+| Claude | ― | Claude Pro：月20ドル | 米ドル（税抜き表示） |
+| Copilot | ― | Microsoft 365 Personal：月2,130円 | 日本円 |
 | NotebookLM | Google AI Plusに含まれる | Google AI Proに含まれる | 日本円 |
 | Canva AI | ― | Canvaプロ：年11,800円（1人あたり） | 日本円 |
 
 NotebookLM（現在の名前はGemini Notebook）は、単体のサブスクではなく、GoogleのAIプラン（Google AI Plus・Pro・Ultra）に含まれる形です。GeminiとNotebookLMを両方使いたい人は、1つのプランで両方の上限が増えます。
 
+表の金額は月払いの料金です（Canvaプロだけ年払い）。年払いにすると、Claude Proは年200ドル（月17ドル相当）、Microsoft 365 Personalは年21,300円になります。
+
 Canvaの料金ページには年払いの金額が載っていて、年11,800円を12か月で割ると、月あたり約983円になります。月払いの金額は、公式の料金ページで確かめてください。
+
+[[chart:col|日本円で払うプランの、月あたりの料金|AI Plus=725, Canvaプロ=983, ChatGPT Go=1400, MS 365=2130, AI Pro=2900, ChatGPT Plus=3000|円|上の表の金額（2026年12月1日確認）。Canvaプロは年11,800円を12か月で割った約983円。AI Plus・AI ProはGoogleのプラン、MS 365はMicrosoft 365 Personalの月払い。Claude Pro（月20ドル）は米ドルのため入れていません]]
 
 ## 無料と有料で何が変わる？6つまとめて比較
 

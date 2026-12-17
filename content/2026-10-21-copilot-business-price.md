@@ -13,14 +13,16 @@ category: Copilot
 
 公式のビジネス向け料金ページと、大企業向けのページで確かめた金額です（税抜き、1ユーザーあたり月額相当）。
 
-| プラン | 公式ページの表示 | 前提 |
-|---|---|---|
-| Microsoft 365 Copilot Business（追加） | 通常 ¥3,148、割引で ¥2,698（年払い） | 対象のBusinessプランを使っている会社、300人まで |
-| Business Standard と Copilot Business のセット | ¥3,523（年払い） | Teamsあり |
-| Business Premium と Copilot Business のセット | ¥4,797（年払い） | Teamsあり、セキュリティ機能が多い |
-| Business Standard（Teamsなし）と Copilot Business | ¥3,041（年払い） | Teamsなし |
-| Business Premium（Teamsなし）と Copilot Business | ¥4,316（年払い） | Teamsなし |
-| Microsoft 365 Copilot（大企業向け） | ¥4,497（年払い）、毎月払いは ¥4,722（年間契約） | 対象の法人向けプラン |
+| プラン | 年払いの金額（月額相当） | 別の金額の表示 | 前提 |
+|---|---|---|---|
+| Microsoft 365 Copilot Business（追加） | ¥3,148（通常） | 割引で ¥2,698（年払い） | 対象のBusinessプランを使っている会社、300人まで |
+| Business Standard と Copilot Business のセット | ¥3,523 | — | Teamsあり |
+| Business Premium と Copilot Business のセット | ¥4,797 | — | Teamsあり、セキュリティ機能が多い |
+| Business Standard（Teamsなし）と Copilot Business | ¥3,041 | — | Teamsなし |
+| Business Premium（Teamsなし）と Copilot Business | ¥4,316 | — | Teamsなし |
+| Microsoft 365 Copilot（大企業向け） | ¥4,497 | 毎月払いは ¥4,722（年間契約） | 対象の法人向けプラン |
+
+[[chart:col|今のMicrosoft 365にCopilotを足す、1人あたりの月額相当|Business割引=2698, Business通常=3148, 大企業向け=4497|円|年払い・税抜き。上の表の「追加」の行と大企業向けの行の数字。割引は2026年12月31日までで初年度だけ（確認日：2026年12月1日）]]
 
 割引の条件は、公式ページに次のように書かれています。
 
@@ -30,6 +32,8 @@ category: Copilot
 - 購入後7日以内のキャンセルは、日割りで返金
 
 社内で予算を組むときは、割引の金額ではなく通常の金額で2年目以降も見積もっておくと、あとで慌てずに済みます。
+
+たとえば、300人までの会社で10人にCopilot Businessを追加すると、通常の金額で ¥3,148 × 10人 × 12か月 ＝ 年¥377,760（税抜き）です。割引の金額なら ¥2,698 × 10人 × 12か月 ＝ 年¥323,760（税抜き・初年度だけ）です。今使っているMicrosoft 365の料金は、これとは別にかかります。
 
 ## 無料のCopilot Chatと有料のCopilotの違い
 

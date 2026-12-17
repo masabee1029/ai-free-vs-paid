@@ -39,6 +39,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -102,6 +103,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: biz-tech (2026-10-27) */
@@ -236,7 +246,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/chatgpt.html" class="on">ChatGPT</a><a href="../category/gemini.html">Gemini</a><a href="../category/claude.html">Claude</a><a href="../category/copilot.html">Copilot</a><a href="../category/notebooklm.html">NotebookLM</a><a href="../category/canva.html">Canva</a><a href="../category/compare.html">比較</a></nav><a href="../index.html"><img class="site-banner" src="../img/header.jpg" alt="AIで作成したイメージ画像：AIの無料と有料くらべ"></a></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/chatgpt.html">ChatGPT</a> ＞ ChatGPTの制限の確認方法｜あと何回使える？上限にかかったときの見分け方</div><article><a class="tag" href="../category/chatgpt.html">ChatGPT</a><span class="date">2026-11-02</span><h1>ChatGPTの制限の確認方法｜あと何回使える？上限にかかったときの見分け方</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-limit-check.jpg" alt="AIで作成したイメージ画像：ChatGPTの制限の確認方法｜あと何回使える？上限にかかったときの見分け方"><div class="lead"><strong>この記事でわかること</strong>ChatGPTの制限の確認方法を、2026年11月2日に公式ヘルプで確かめました。「あと何回使える？」の残り回数は、ファイルのアップロードでは画面に出ません。上限にかかったときは、出たメッセージで「ファイル・画像などの道具の上限」「考えるモデルの上限」「チャットがいっぱい」のどれかを見分け、リセットの時刻を確かめるのが近道です。無料と有料のちがいも表で整理します。</div><p>ChatGPTで資料をまとめている途中に、「上限に達しました」と出て手が止まったこと、ありますよね。<br>結論から言うと、<strong>ChatGPTの制限の確認方法は「出たメッセージを読む」がいちばん確かです</strong>。OpenAIの公式ヘルプには、上限に達するとChatGPTが知らせてくれて、リセットの時刻が分かるときは画面に表示する、と書かれています。一方で、ファイルのアップロードについては「あと何回使えるか」の残りは、現時点では画面に表示されないと案内されています。<br>この記事では、あなたが上限にかかったとき、どの上限なのかをすぐ見分けられるように、公式ヘルプで確かめた内容だけを表にまとめます。</p>
 <p><strong>確認日：2026年12月1日</strong>（料金・上限は各社の公式情報で確認。変わることがあります）</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">ChatGPTの制限は3種類｜まずは全体の地図</a></li><li><a href="#s2">あと何回使える？｜残りの回数を確かめる方法</a></li><li><a href="#s3">上限にかかったときの見分け方｜メッセージで判断する</a></li><li><a href="#s4">無料と有料で何が変わる？｜上限まわりのちがい</a></li><li><a href="#s5">向かない人・注意点｜会社で使う前に</a></li><li><a href="#s6">確かめた公式の情報</a></li><li><a href="#s7">まとめ</a></li></ol></div><h2 id="s1">ChatGPTの制限は3種類｜まずは全体の地図</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">ChatGPTの制限は3種類｜まずは全体の地図</a></li><li><a href="#s2">あと何回使える？｜残りの回数を確かめる方法</a></li><li><a href="#s3">上限にかかったときの見分け方｜メッセージで判断する</a></li><li><a href="#s4">無料と有料で何が変わる？｜上限まわりのちがい</a></li><li><a href="#s5">向かない人・注意点｜会社で使う前に</a></li><li><a href="#s6">確かめた公式の情報</a></li><li><a href="#s7">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>利用規程</dt><dd>会社が決めた、道具や情報の使い方の決まり</dd></dl></div><h2 id="s1">ChatGPTの制限は3種類｜まずは全体の地図</h2>
 <p>ChatGPTの「上限」と呼ばれるものは、ひとつではありません。2026年11月2日にOpenAIヘルプセンターで確かめた内容をもとに、大きく3つに分けました。</p>
 <div class="tbl"><table><tr><th>種類</th><th>何が止まる？</th><th>無料版の公式の書き方</th><th>待てば戻る？</th></tr><tr><td>① 道具の上限</td><td>ファイル・画像のアップロード、画像生成、データ分析、音声など</td><td>道具ごとに別々の上限がある</td><td>戻る（リセットの時刻を画面で案内）</td></tr><tr><td>② 考えるモデルの上限</td><td>有料版でじっくり考える設定（Thinking）を選んだときの回数</td><td>無料版は「Think」を使う形</td><td>戻る（ほかのモデルで続けられることもある）</td></tr><tr><td>③ チャットがいっぱい</td><td>その1つの会話だけ（「Context window full」「Chat memory full」）</td><td>回数の決まりはない</td><td>戻らない。新しいチャットで続ける</td></tr></table></div>
 <p>まず知っておくと安心なのは、<strong>無料版でも、ふだんのテキストのやりとりは回数無制限</strong>ということです。公式ヘルプと料金ページの両方に、テキストチャットは無制限（不正利用を防ぐための安全対策はあり）と書かれています。<br>つまり「急に止まった」ときは、たいてい①の道具の上限か、③のチャットがいっぱいのどちらかです。</p>
@@ -246,7 +256,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <div class="tbl"><table><tr><th>確かめたいこと</th><th>画面で分かる？</th><th>公式ヘルプの記載</th></tr><tr><td>ファイルのアップロードの残り回数</td><td><strong>分からない</strong></td><td>アップロードの回数の上限に、どれだけ使ったか・残っているかは、現時点では表示されない</td></tr><tr><td>保存したファイルの容量</td><td>分かる</td><td>「設定」→「ストレージ」で確かめられる（回数の上限とは別物）</td></tr><tr><td>上限にかかったあと、いつ戻るか</td><td>分かることが多い</td><td>分かるときは、リセットの時刻を画面に表示する</td></tr><tr><td>チャットがいっぱいになった会話の戻る時刻</td><td>出ない</td><td>その会話にはリセットの時刻は示されない</td></tr></table></div>
 <p>ここで大事なのは、<strong>「設定」→「ストレージ」で見える数字は、アップロードの回数の上限とは別</strong>ということです。容量に余裕があっても、回数の上限にかかることはあります。公式ヘルプでも、保存の容量とアップロードの回数の上限は別々だと書かれています。</p>
 <p>数字で分かっているのは、ファイルのアップロードです。</p>
-<div class="tbl"><table><tr><th>項目</th><th>無料版</th><th>有料版</th></tr><tr><td>ファイルのアップロード</td><td><strong>1日3ファイルまで</strong></td><td>3時間ごとに80ファイルまで（全体の上限として記載）</td></tr><tr><td>混み合う時間帯</td><td>上限が下がることがある</td><td>上限が下がることがある</td></tr><tr><td>1つのプロジェクトに入れられるファイル</td><td>5ファイルまで</td><td>Go・Plus：25ファイル／Pro・Business・Enterpriseなど：40ファイル</td></tr><tr><td>ライブラリ（保存したファイルの置き場所）の容量</td><td>500MB</td><td>公式ヘルプのプランごとの案内による</td></tr></table></div>
+<div class="tbl"><table><tr><th>項目</th><th>無料版</th><th>有料版</th></tr><tr><td>ファイルのアップロード</td><td><strong>1日3ファイルまで</strong></td><td>3時間ごとに80ファイルまで（全体の上限として記載）</td></tr><tr><td>混み合う時間帯</td><td>上限が下がることがある</td><td>上限が下がることがある</td></tr><tr><td>1つのプロジェクトに入れられるファイル</td><td>5ファイルまで</td><td>プランによって25ファイルまたは40ファイル（内訳は表の下）</td></tr><tr><td>ライブラリ（保存したファイルの置き場所）の容量</td><td>500MB</td><td>公式ヘルプのプランごとの案内による</td></tr></table></div>
+<p>有料版でプロジェクトに入れられるファイルは、Go・Plusが25ファイルまで、Pro・Business・Enterpriseなどが40ファイルまでです。</p>
 <p>画像生成・データ分析・音声などは、公式ヘルプに「上限がある」とは書かれていますが、具体的な回数は書かれていません。この記事でも数字は書きません。<br>残りが画面に出ないので、いちばん確かな方法は<strong>自分で数えること</strong>です。無料版なら、その日にアップロードしたファイルの数をメモしておくだけで、「あと何回」がだいたい分かります。</p>
 <h2 id="s3">上限にかかったときの見分け方｜メッセージで判断する</h2>
 <p>では、止まったときにどれなのかを見分けましょう。出てきたメッセージや状況で、次の表に当てはめてみてください。</p>

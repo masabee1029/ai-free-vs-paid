@@ -30,7 +30,8 @@ Claude for Excelは、無料版では使えません。公式の料金ページ�
 
 | 項目 | 無料（Free） | 有料（Pro） |
 |---|---|---|
-| 料金 | 0ドル | 月20ドル（年払いなら月17ドル相当） |
+| 料金（月払い） | 0ドル | 月20ドル |
+| 料金（年払い） | ― | 月17ドル相当 |
 | Claude for Microsoft 365（Excel・Word・PowerPointなどで使う追加機能） | なし | あり |
 | Claude for Microsoft Outlook | なし | あり |
 | Claudeの画面にExcelファイルを添付して質問 | できる | できる |
