@@ -9,7 +9,7 @@ AIの有料プランに申し込む前に、「本当に払う価値があるか
 
 [[fig:ai-paid-before-you-pay-1.png|申し込む前に、3つの確認を上から順番に|draw]]
 
-**確認日：2026年12月1日**（料金・上限は各社の公式情報で確認。変わることがあります）
+**確認日：2026年12月18日**（料金・上限は各社の公式情報で確認。変わることがあります）
 
 
 ## 6つのAIの課金を比較：個人向けの料金
@@ -46,7 +46,7 @@ AIの有料プランに申し込む前に、「本当に払う価値があるか
 | Claude | 5時間ごとに入れ替わる枠。プロジェクトは最大5つ | Proで5時間あたり無料版の少なくとも5倍。Opusなどのモデル、Claude for Microsoft 365 |
 | Copilot | 無料のMicrosoftアカウントでの利用には制限あり | Personalで無料版より高い上限、Word・Excel・PowerPoint・Outlookの中のCopilot |
 | NotebookLM | ノートブック100冊、1冊あたり資料50件 | Plusで200冊・100件、Proで500冊・300件 |
-| Canva AI | AI機能は最大20回（毎月リセット） | プロで高品質のモデル最大200回、または最高品質のモデル最大20回 |
+| Canva AI | 標準のモデルで最大200回、高品質のモデルで最大20回（枠は共通。毎月リセット） | プロで標準のモデル最大2,000回、または高品質のモデル最大200回、または最高品質のモデル最大20回 |
 
 たとえば、ChatGPTで「ふだんの文章の相談」だけに使っているなら、公式ヘルプによると無料版でもテキストのやり取りは無制限なので、有料にしても変化を感じにくいかもしれません。一方で、画像づくりやファイルの分析で上限に届いているなら、有料にした差を感じやすいです。
 
@@ -58,7 +58,7 @@ AIの有料プランに申し込む前に、「本当に払う価値があるか
 
 | 確かめること | 内容 |
 |---|---|
-| 通貨 | ChatGPTとClaudeは米ドル。Gemini・Copilot（Microsoft 365）・Canvaは日本円の表示 |
+| 通貨 | Claudeは米ドル。ChatGPT（日本の料金ページ）・Gemini・Copilot（Microsoft 365）・Canvaは日本円の表示 |
 | 税 | Claudeの料金ページには「表示価格には該当する税金は含まれていません」と書かれている。ほかのサービスも請求画面で確認 |
 | 年払い | ChatGPTのGo・Plus・Proは、公式ヘルプによると年払いなし。Claude Pro・Microsoft 365・Canvaは年払いあり |
 | 解約 | 申し込んだ場所（Webサイト、App Store、Google Playなど）で解約する。アプリを消しても解約にはならない |
@@ -112,6 +112,8 @@ AIにお金をかける前に、使い方の基本を本で整理しておくと
 
 - [ChatGPT Business - 概要（OpenAI Help Center）](https://help.openai.com/ja-jp/articles/8792828-chatgpt-business-overview)
 - [プランと料金（Claude 公式）](https://claude.com/ja/pricing)
+- [ChatGPT プランと料金（公式・日本）](https://chatgpt.com/ja-JP/pricing/)
+- [Canva AI 画像生成（プランごとのAI利用枠の回数）](https://www.canva.com/ja_jp/ai-image-generator/)
 - [Google AI のプラン（Gemini 公式）](https://gemini.google/jp/subscriptions/?hl=ja)
 - [Microsoft 365 のプランと価格を比較](https://www.microsoft.com/ja-jp/microsoft-365/buy/compare-all-microsoft-365-products)
 

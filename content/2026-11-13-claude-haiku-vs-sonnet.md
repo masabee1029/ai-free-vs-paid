@@ -31,6 +31,7 @@ Claude HaikuとSonnetの違いを一言でいうと、**Haikuは「いちばん�
 | Free（無料） | 0ドル | ― | Sonnet・Haiku（Opusはなし） |
 | Pro | 月20ドル | 月17ドル相当 | Opus・Sonnet・Haiku |
 | Max | 月100ドル | ― | Opus・Sonnet・Haiku |
+| Ultra | 月200ドル | ― | Opus・Sonnet・Haiku |
 | Team（標準席） | 1席月25ドル | 1席月20ドル | Opus・Sonnet・Haiku |
 
 つまり、**HaikuとSonnetの違いを試すだけなら、無料版でできます**。有料版で増えるのは、上位モデルのOpusと、使える量です。料金ページには、使える量の上限は「どのモデルを使うか」や、会話の長さ、ファイルの大きさでも変わる、と書かれています。同じ無料版でも、長い会話や大きなファイルを渡すと、早く上限に近づきます。プランの違いは[Claudeの無料と有料の違い](claude-free-vs-paid.html)に、無料版の上限は[Claude無料版の上限](claude-free-limits.html)にまとめています。
