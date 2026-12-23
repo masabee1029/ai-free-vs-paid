@@ -332,20 +332,6 @@
    "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BELTL+BWRYQ+50+7S2AYP\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www24.a8.net/svt/bgt?aid=261021945020&wid=005&eno=01&mid=s00000000018047040000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BELTL+BWRYQ+50+7S2AYP\" alt=\"\">"
   },
   {
-   "name": "GMKtec（ミニPC）",
-   "note": "机に置ける小さなPCで、AIを使う1台をそろえる",
-   "btn": "公式ストアを見る",
-   "cats": [
-    "Gemini",
-    "Claude",
-    "比較"
-   ],
-   "asp": "a8",
-   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QQQA+5W12+5YRHE",
-   "beacon": "https://www11.a8.net/0.gif?a8mat=4BENDR+7QQQA+5W12+5YRHE",
-   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QQQA+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261023967013&wid=005&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BENDR+7QQQA+5W12+5ZU29\" alt=\"\">"
-  },
-  {
    "name": "Qualit（中古パソコン）",
    "note": "12か月保証つきの中古PCで、AI用の1台を安くそろえる",
    "btn": "中古PCを見る",
@@ -731,5 +717,189 @@
   "sub": "ChatGPT・Gemini対応／著者 まさび／500円・Kindle Unlimited 対象",
   "note": "絵が苦手でも、言葉で頼める39の頼み方を1冊にまとめました。作例の画像は載せていない、文字だけの本です。サイトとは別に書き下ろした内容です。",
   "btn": "Amazonで見る（Kindle）"
- }
+ },
+ "ads_off": [
+  {
+   "name": "GMKtec（ミニPC）",
+   "note": "机に置ける小さなPCで、AIを使う1台をそろえる",
+   "btn": "公式ストアを見る",
+   "cats": [
+    "Gemini",
+    "Claude",
+    "比較"
+   ],
+   "asp": "a8",
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QQQA+5W12+5YRHE",
+   "beacon": "https://www11.a8.net/0.gif?a8mat=4BENDR+7QQQA+5W12+5YRHE",
+   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QQQA+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261023967013&wid=005&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BENDR+7QQQA+5W12+5ZU29\" alt=\"\">"
+  }
+ ],
+ "ad_map": {
+  "ai-documents-free-vs-paid": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "ai-free-recommend": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）",
+   "ConoHa AI Canvas"
+  ],
+  "ai-paid-before-you-pay": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）",
+   "ConoHa AI Canvas"
+  ],
+  "ai-subscription-compare": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）",
+   "ConoHa AI Canvas"
+  ],
+  "canva-ai-age-limit": [],
+  "canva-ai-documents": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "canva-ai-free-limits": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "canva-ai-free-vs-paid": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "canva-ai-image-generation-free": [
+   "ConoHa AI Canvas"
+  ],
+  "canva-ai-price": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "canva-ai-slides-free": [
+   "MiriCanvas（AIプレゼン）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-business-price": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-credits-price": [],
+  "chatgpt-file-upload-limits": [],
+  "chatgpt-free-limits": [],
+  "chatgpt-free-vs-paid": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-free-what-you-can-do": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-go-price": [],
+  "chatgpt-image-limits": [
+   "ConoHa AI Canvas"
+  ],
+  "chatgpt-limit-check": [],
+  "chatgpt-opt-out-training": [],
+  "chatgpt-paid-payment-trial": [],
+  "chatgpt-plans-price": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-vs-claude": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "chatgpt-vs-gemini": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "claude-beginner-howto": [],
+  "claude-for-excel": [],
+  "claude-free-file-upload": [],
+  "claude-free-limits": [],
+  "claude-free-vs-paid": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "claude-haiku-vs-sonnet": [],
+  "claude-max-vs-pro": [],
+  "claude-opus-pricing": [],
+  "claude-price-yen": [],
+  "claude-team-price": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "claude-vs-gemini": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "copilot-business-price": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "copilot-free-limits": [],
+  "copilot-free-vs-paid": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "copilot-history-company": [],
+  "copilot-in-excel": [],
+  "copilot-personal-price": [],
+  "copilot-personal-vs-work": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "copilot-vs-gemini": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "gemini-ai-pro-vs-ultra": [],
+  "gemini-cancel-subscription": [],
+  "gemini-deep-research-free": [],
+  "gemini-enterprise-price": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "gemini-free-howto": [],
+  "gemini-free-limits": [],
+  "gemini-free-vs-paid": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "gemini-image-limits": [
+   "ConoHa AI Canvas"
+  ],
+  "gemini-models-compare": [],
+  "gemini-opt-out-training": [],
+  "gemini-plans-price": [],
+  "gemini-plus-vs-pro": [],
+  "gemini-student-free": [],
+  "gemini-vs-notebooklm": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ],
+  "notebooklm-annual-plan": [
+   "Notta（AI文字起こし）"
+  ],
+  "notebooklm-audio-overview-free": [],
+  "notebooklm-free-howto": [
+   "Notta（AI文字起こし）"
+  ],
+  "notebooklm-free-limits": [],
+  "notebooklm-free-vs-paid": [
+   "Notta（AI文字起こし）"
+  ],
+  "notebooklm-price": [
+   "Notta（AI文字起こし）"
+  ],
+  "notebooklm-security": [],
+  "notebooklm-transcription-free": [
+   "Notta（AI文字起こし）",
+   "PLAUD（AIボイスレコーダー）"
+  ],
+  "notebooklm-vs-claude": [
+   "Notta（AI文字起こし）",
+   "イルシル（AIスライド）"
+  ]
+ },
+ "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
