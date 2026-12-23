@@ -17,7 +17,7 @@ Geminiの無料と有料の違いは、ひとことで言うと「**使える量
 |---|---|---|---|
 | 月額 | 0円 | 725円 | 2,900円 |
 | 使用量の上限 | 標準 | 無料版の2倍 | 無料版の4倍 |
-| 料金ページに書かれたモデル | モデルの自動選択 | Gemini Helium | Gemini Neon・Helium |
+| チャットで選べるモデル | 自動モード・Gemini 4 Helium | 自動モード・Gemini 4 Helium | 自動モード・Gemini 4 Helium・Neon |
 | 一度に読める量（コンテキスト） | 32,000トークン | 128,000トークン | 100万トークン |
 | Gmail・ドキュメントの中で使う | なし（Geminiアプリ側から呼び出す形） | Gemini in Gmail など | Gemini in Gmail・ドキュメント など |
 | Deep Research（調べ物の自動まとめ） | 使える（混雑時は使えない場合あり） | 使える | 使える |
@@ -99,6 +99,7 @@ Geminiの基本を1冊で押さえておくと、プランを選ぶときの判�
 ## 確かめた公式の情報
 
 - [Google AI プランの比較（Gemini 定期購入）](https://gemini.google/jp/subscriptions/)
+- [Gemini モデルについて（ヘルプ）](https://support.google.com/gemini/answer/18648722?hl=ja)
 - [Gemini アプリの使用量上限（ヘルプ）](https://support.google.com/gemini/answer/16275805?hl=ja)
 - [Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961?hl=ja)
 - [Google Workspace の生成 AI に関するプライバシー ハブ](https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=ja)

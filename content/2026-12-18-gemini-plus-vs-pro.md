@@ -6,7 +6,7 @@ category: Gemini
 Geminiの有料プランが「Plus」と「Pro」の2つあって、どちらを選べばいいか迷っていませんか？
 結論からいうと、**まず試すならGoogle AI Plus（月725円）、Gmailやドキュメントの中で毎日使いたい・保存容量も大きくしたいならGoogle AI Pro（月2,900円）**が目安です。月額の差は、2,900円−725円で**月2,175円**です。
 
-**確認日：2026年12月18日**（料金・上限は各社の公式情報で確認。変わることがあります）
+**確認日：2026年12月18日**（モデルは12月24日。料金・上限は各社の公式情報で確認。変わることがあります）
 
 **この記事でわかること：** 月額と年間の合計、PlusとProの違いの表、どちらが向いているかの選び方、向かない人。
 
@@ -33,7 +33,7 @@ Geminiの有料プランが「Plus」と「Pro」の2つあって、どちらを
 | 使用量の上限 | 標準 | 標準の2倍 | 標準の4倍 |
 | 保存容量（ストレージ） | 今回は確認せず | 400GB | 5TB |
 | 一度に読める量（コンテキストウィンドウ） | 32,000トークン | 128,000トークン | 100万トークン |
-| 使えるGeminiのモデル | 公式ページに記載なし | Gemini 4 Hydrogen（Omni Flashは制限つき） | Gemini 4 Neon・Gemini 4 Hydrogen・Omni Flash |
+| 使えるGeminiのモデル | 自動モード・Gemini 4 Helium | 自動モード・Gemini 4 Helium | 自動モード・Gemini 4 Helium・Neon |
 | Gemini Notebook（NotebookLM） | 標準 | 上限が広がる | 上限が5倍 |
 | Gmail・ドキュメントの中のGemini | 今回は確認せず | Gmailなど | Gmail・ドキュメント・Vidsなど |
 | Google Flowのクレジット（動画・画像づくり） | 今回は確認せず | 200 | 1,000 |
@@ -78,6 +78,7 @@ Ultraを含む、さらに上のプランとの比べ方は、[Gemini AI ProとU
 
 - [Google AIプランの比較（Gemini 定期購入）](https://gemini.google/jp/subscriptions/)
 - [Google AI Plus / Pro / Ultra の概要](https://one.google.com/about/google-ai-plans/)
+- [Gemini モデルについて（ヘルプ）](https://support.google.com/gemini/answer/18648722?hl=ja)
 - [Geminiアプリの使用量上限と機能の提供状況（ヘルプ）](https://support.google.com/gemini/answer/16275805?hl=ja)
 
 ## まとめ
