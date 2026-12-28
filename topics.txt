@@ -70,7 +70,7 @@
 # 2026-12-23 追加（ネタ切れのため自動で10本。検索候補から、既存記事と被らない疑問）
 済 Geminiの有料プランの解約方法｜Google AI Proをやめると何が変わる？ | Gemini | gemini-cancel-subscription
 済 Claude Proの解約方法｜無料に戻すと何が使えなくなる？ | Claude | claude-pro-cancel
-Copilotの有料プランの解約方法｜Microsoft 365の自動更新を止める | Copilot | copilot-cancel-subscription
+済 Copilotの有料プランの解約方法｜Microsoft 365の自動更新を止める | Copilot | copilot-cancel-subscription
 ChatGPTはログインなしで無料で使える？登録した場合との違い | ChatGPT | chatgpt-no-login-free
 ChatGPT無料版の音声会話の制限｜どこまで話せる？ | ChatGPT | chatgpt-free-voice-limit
 Gemini無料版で音声会話はできる？Gemini Liveと有料の違い | Gemini | gemini-live-free
