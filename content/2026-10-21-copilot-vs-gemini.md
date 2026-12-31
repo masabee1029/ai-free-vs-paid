@@ -7,7 +7,7 @@ category: 比較
 結論から言うと、**会社のPCで使うなら、会社がMicrosoft 365を使っているならCopilot、Google Workspaceを使っているならGemini**が基本の選び方です。会社のアカウントで使うと、会社のデータを守る仕組みの中でAIを使えるためです。
 この記事では、会社のPCで使う場面に絞って、CopilotとGeminiの無料で使える範囲、有料版の料金、使う前に確かめたいことを表で並べます。
 
-**確認日：2026年12月1日**（料金・上限は各社の公式情報で確認。変わることがあります）
+**確認日：2027年1月1日**（料金・上限は各社の公式情報で確認。変わることがあります）
 
 ## 結論：会社のメールと資料がどこにあるかで選ぶ
 
@@ -43,11 +43,11 @@ category: 比較
 | 項目 | 無料 | 有料（Copilot） | 有料（Gemini） |
 |---|---|---|---|
 | 料金の形 | 契約中のプランに含まれる範囲 | 今のMicrosoft 365に足すアドオン（追加の契約） | Google Workspaceのプランに含まれる |
-| 金額の例（年払い・税抜き） | 0円 | Microsoft 365 Copilot Business：月2,698円相当（2026年12月31日までのキャンペーン価格。通常は3,148円） | Business Starter：月800円、Business Standard：月1,600円、Business Plus：月2,500円 |
+| 金額の例（年払い・税抜き） | 0円 | Microsoft 365 Copilot Business：月3,148円相当（通常の価格。割引の案内の期間は2026年12月31日まで） | Business Starter：月800円、Business Standard：月1,600円、Business Plus：月2,500円 |
 | 月払いの場合 | ― | Microsoft 365 Copilot Business：月3,778円 | 公式の料金ページで確認 |
 | 増えること | ― | Word・Excel・PowerPoint・Outlook・Teamsの中のCopilot、業務データをもとにするAIチャット、調査や分析のエージェント（決まった作業を任せられるAIの機能） | Standard以上で、ドキュメント・スプレッドシート・スライド・Meet・ドライブの中のGemini、より高性能なモデル |
 
-[[chart:col|1人あたりの月の金額（年払い・税抜き）|Starter=800, Standard=1600, Plus=2500, Copilot割引=2698, Copilot通常=3148|円|上の表の数字。Starter・Standard・PlusはGoogle Workspaceのプランそのものの料金。CopilotはMicrosoft 365 Copilot Businessで、今のMicrosoft 365の料金に足す金額。割引は2026年12月31日まで]]
+[[chart:col|1人あたりの月の金額（年払い・税抜き）|Starter=800, Standard=1600, Plus=2500, Copilot=3148|円|上の表の数字。Starter・Standard・PlusはGoogle Workspaceのプランそのものの料金。CopilotはMicrosoft 365 Copilot Businessで、今のMicrosoft 365の料金に足す金額（確認日：2027年1月1日）]]
 
 Microsoftの料金ページには、Copilotを含んだセットのプランもあります。Microsoft 365 Business Standard（Copilotを含む）は年払いで月3,523円相当、Business Premium（Copilotを含む）は月4,797円相当です（税抜き）。大企業向けの料金は、公式の料金ページで最新の金額を確かめてください。
 
@@ -114,7 +114,7 @@ Copilotの使い方を本で順番に学びたい人は、入門書を1冊手元
 
 - Microsoft 365の会社ならCopilot、Google Workspaceの会社ならGemini
 - 会社のアカウントで使うと、会社のデータを守る仕組みの中で使える
-- Microsoft 365 Copilot Businessは年払いで月2,698円相当（キャンペーン価格・税抜き）、Google WorkspaceはStarterで月800円から
+- Microsoft 365 Copilot Businessは年払いで月3,148円相当（通常の価格・税抜き）、Google WorkspaceはStarterで月800円から
 - 使う前に、利用規程・サインイン中のアカウント・入れる情報の3つを確かめる
 
 まずは今日、会社のPCでサインイン中のアカウントが会社のものかどうかを、画面の右上で確かめてみてください。あなたの会社のPCには、どちらのAIが用意されているでしょうか。

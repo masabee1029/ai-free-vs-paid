@@ -1,12 +1,12 @@
 ---
 title: AI資料作成の無料と有料の比較｜Canva・Copilot・Gemini・ChatGPTで何が違う？
-description: AI資料作成の無料と有料の違いを、Canva・Copilot・Gemini・ChatGPTの4つで比べました。2026年12月14日に公式ページで確かめた、作り方の入口、無料で使える範囲、有料で変わる点、書き出しの形を表で整理します。会社員の選び方つきです。
+description: AI資料作成の無料と有料の違いを、Canva・Copilot・Gemini・ChatGPTの4つで比べました。2027年1月1日に公式ページで確かめた、作り方の入口、無料で使える範囲、有料で変わる点、書き出しの形を表で整理します。会社員の選び方つきです。
 category: 比較
 ---
 「AIで資料を作りたいけれど、Canva、Copilot、Gemini、ChatGPTのどれを選べばいいのか分からない」と、手が止まったことはありませんか？
 結論からいうと、**CanvaとGeminiは無料でも試せて、有料で使える量が増える。Copilotは会社や契約のライセンスが前提。ChatGPTのスライド機能は有料プランが対象**、という違いがあります。この記事では、公式ページで確かめた範囲だけを、表で並べます。
 
-**確認日：2026年12月14日**（料金・上限は各社の公式情報で確認。変わることがあります）
+**確認日：2027年1月1日**（料金・上限は各社の公式情報で確認。変わることがあります）
 
 **この記事でわかること：** 4つのAIの資料の作り方の入口、無料と有料の違い、書き出しの形、会社員の選び方、向かない人。
 
@@ -73,12 +73,12 @@ OpenAIの公式ヘルプ（ChatGPTのスライド）では、スライドの対�
 
 ## 確かめた公式の情報
 
-- [Canva：AIでスライドを作る](https://www.canva.com/ja_jp/features/ai-slide/)（2026年12月14日に確認）
-- [Microsoft サポート：PowerPointのCopilotで新しいプレゼンテーションを作成する](https://support.microsoft.com/ja-jp/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint)（2026年12月14日に確認）
-- [Gemini ヘルプ：Canvasでドキュメント・アプリなどを作成する](https://support.google.com/gemini/answer/16047321?hl=ja)（2026年12月14日に確認）
-- [Gemini ヘルプ：Geminiアプリの使用量上限と機能の提供状況](https://support.google.com/gemini/answer/16275805?hl=ja)（2026年12月14日に確認）
+- [Canva：AIでスライドを作る](https://www.canva.com/ja_jp/features/ai-slide/)（2027年1月1日に確認）
+- [Microsoft サポート：PowerPointのCopilotで新しいプレゼンテーションを作成する](https://support.microsoft.com/ja-jp/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint)（2027年1月1日に確認）
+- [Gemini ヘルプ：Canvasでドキュメント・アプリなどを作成する](https://support.google.com/gemini/answer/16047321?hl=ja)（2027年1月1日に確認）
+- [Gemini ヘルプ：Geminiアプリの使用量上限と機能の提供状況](https://support.google.com/gemini/answer/16275805?hl=ja)（2027年1月1日に確認）
 - [Google Workspace Updates：Geminiアプリでプレゼンテーションを作成（2025年10月）](https://workspaceupdates.googleblog.com/2025/10/generate-presentations-in-gemini-app.html)
-- [OpenAI ヘルプ：ChatGPTのスライド](https://help.openai.com/en/articles/20001605-slides-in-chatgpt)（2026年12月14日に確認）
+- [OpenAI ヘルプ：ChatGPTのスライド](https://help.openai.com/en/articles/20001605-slides-in-chatgpt)（2027年1月1日に確認）
 
 ## まとめ
 
